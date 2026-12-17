@@ -4,6 +4,7 @@ Cómo preparar el entorno para abrir los notebooks
 
 Archivos del curso:
   - nb1_regresion_patsy.ipynb
+  - nb1_regresion_patsy_logit.ipynb   (complemento: regresión logística)
   - nb2_series_arima.ipynb
   - nb3_sarimax_taller.ipynb
   - requirements.txt   (lista de librerías necesarias)
